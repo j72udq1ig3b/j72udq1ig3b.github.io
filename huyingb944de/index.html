@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虎影b944的dcom_虎影b944官方品牌站_虎影b944影像工坊</title>
+<meta name="description" content="虎影b944的dcom是虎影b944影像工坊官方站，介绍虎影b944系列便携影像设备、拍摄视角、创作流程与服务支持，帮创作者记录真实光影片段。">
+<meta name="keywords" content="虎影b944的dcom,虎影b944,虎影b944影像工坊,便携影像设备">
+<meta name="author" content="虎影b944影像工坊">
+<meta property="og:title" content="虎影b944的dcom_虎影b944官方品牌站">
+<meta property="og:description" content="虎影b944影像工坊官方品牌站，专注便携影像设备与日常创作记录。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e3a5f'/%3E%3Cpath d='M16 22h32v22H16z' fill='none' stroke='%23e8b04b' stroke-width='4'/%3E%3Ccircle cx='32' cy='33' r='7' fill='%23e8b04b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --primary:#1e3a5f;
+  --primary-deep:#142a45;
+  --primary-soft:#2f547e;
+  --accent:#e8b04b;
+  --accent-deep:#c9902c;
+  --ink:#1b2532;
+  --ink-soft:#4a5a6e;
+  --line:#dbe3ec;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --teal:#2c7a7b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,42,69,.09);
+  --shadow-lg:0 18px 46px rgba(20,42,69,.16);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-soft);text-decoration:none}
+a:hover{color:var(--accent-deep)}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.16rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary);white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:none;
+  background:linear-gradient(140deg,var(--primary) 0%,var(--primary-soft) 60%,#3c6b9c 100%);
+  display:grid;place-items:center;color:var(--accent);font-size:.7rem;font-weight:700;
+  box-shadow:inset 0 0 0 2px rgba(232,176,75,.35);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.12em}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;align-items:center}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:8px;
+  font-size:.93rem;color:var(--ink-soft);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eef3f9;color:var(--primary)}
+.header-search{
+  display:flex;align-items:center;gap:.4rem;
+  background:#eef3f9;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .35rem .3rem .85rem;
+}
+.header-search input{
+  border:none;background:transparent;outline:none;width:9.5rem;
+  font-size:.86rem;color:var(--ink);padding:.2rem 0;
+}
+.header-search input::placeholder{color:#8b99ab}
+.header-search button{
+  background:var(--primary);color:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.8rem;transition:background .2s;
+}
+.header-search button:hover{background:var(--primary-deep)}
+.nav-toggle{
+  display:none;width:42px;height:42px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;
+  place-items:center;
+}
+.nav-toggle span{display:block;width:19px;height:2px;background:var(--primary);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:19px;height:2px;background:var(--primary);
+  transition:transform .25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 460px at 82% -12%,rgba(232,176,75,.28),transparent 62%),
+    linear-gradient(150deg,var(--primary-deep) 0%,var(--primary) 48%,#2b5280 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -55% 45%;
+  height:420px;background:radial-gradient(closest-side,rgba(232,176,75,.22),transparent);
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.06fr .94fr;gap:2.6rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.78rem;letter-spacing:.14em;color:var(--accent);
+  border:1px solid rgba(232,176,75,.45);border-radius:999px;
+  padding:.3rem .85rem;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.72rem,3.5vw,2.72rem);line-height:1.28;font-weight:800;
+  letter-spacing:.01em;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.02rem;color:#d8e3ef;max-width:34rem;margin-bottom:1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.45rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1f08;box-shadow:0 10px 24px rgba(232,176,75,.32)}
+.btn-primary:hover{background:#f0bd60;color:#2a1f08;transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:20px;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.18);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:-1rem;
+  background:#fff;color:var(--primary);border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);
+  font-size:.8rem;line-height:1.4;border-left:4px solid var(--accent);
+}
+.hero-badge strong{display:block;font-size:1.05rem;color:var(--primary-deep)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2.6rem;padding-top:1.4rem;
+  position:relative;z-index:2;
+}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent);font-weight:800;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#c9d8e8}
+
+/* ---------- section generic ---------- */
+.section{padding:3.8rem 0}
+.section.alt{background:#fff;border-block:1px solid var(--line)}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.18em;font-weight:700;
+  color:var(--accent-deep);background:#fdf3df;border-radius:999px;padding:.24rem .8rem;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.35;color:var(--primary-deep);font-weight:800}
+.section-head p{color:var(--ink-soft);margin-top:.7rem;font-size:.97rem}
+
+/* ---------- about / feature grid ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(20,42,69,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d5e6}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:#eef3f9;color:var(--primary);font-weight:800;font-size:.9rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.05rem;color:var(--primary-deep);margin-bottom:.45rem;font-weight:700}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+.card ul{margin-top:.7rem;font-size:.88rem;color:var(--ink-soft)}
+.card ul li{padding-left:1rem;position:relative;margin-top:.3rem}
+.card ul li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+/* ---------- product / filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.86rem;font-weight:500;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--primary-soft);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(30,58,95,.22)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.product figure{position:relative;overflow:hidden;background:#eef3f9}
+.product img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+.product:hover img{transform:scale(1.05)}
+.product .p-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,42,69,.86);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:6px;letter-spacing:.05em;
+}
+.product .p-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.product h3{font-size:1.04rem;color:var(--primary-deep);margin-bottom:.35rem}
+.product .meta{font-size:.8rem;color:#7d8da0;margin-bottom:.55rem}
+.product p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.p-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);border-radius:8px;padding:.36rem .7rem;
+  font-size:.8rem;color:var(--ink-soft);background:#f7fafd;transition:all .2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--primary-soft);color:var(--primary)}
+.mini-btn.liked{background:#fdf3df;border-color:var(--accent);color:var(--accent-deep);font-weight:600}
+.mini-btn.saved{background:#eaf2fa;border-color:var(--primary-soft);color:var(--primary);font-weight:600}
+.empty-tip{
+  display:none;padding:2rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;
+}
+.empty-tip.show{display:block}
+
+/* ---------- timeline / story ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.timeline{margin-top:1.2rem;border-left:2px solid var(--line);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.15rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.85rem;top:.5rem;width:10px;height:10px;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #fdf3df;
+}
+.timeline strong{color:var(--primary-deep);font-size:.98rem}
+.timeline span{display:block;font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- faq ---------- */
+.faq{max-width:52rem;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  text-align:left;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--primary-deep);
+  transition:background .2s;
+}
+.faq-q:hover{background:#f7fafd}
+.faq-q .sign{flex:none;width:24px;height:24px;border-radius:50%;background:#eef3f9;color:var(--primary);display:grid;place-items:center;font-size:1rem;transition:transform .25s,background .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--accent);color:#2a1f08}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- quote / comments ---------- */
+.quote-band{
+  background:linear-gradient(120deg,var(--primary-deep),var(--primary-soft));
+  color:#fff;border-radius:20px;padding:2.6rem 2.2rem;position:relative;overflow:hidden;
+}
+.quote-band::before{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(232,176,75,.4),transparent);
+}
+.quote-band blockquote{font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.65;font-weight:600;max-width:46rem}
+.quote-band cite{display:block;margin-top:1rem;font-style:normal;font-size:.86rem;color:#d6e2ef}
+.comments{margin-top:2rem;display:grid;gap:.9rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem}
+.comment .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.avatar{width:32px;height:32px;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:700;flex:none}
+.comment .who b{font-size:.9rem;color:var(--primary-deep)}
+.comment .who time{font-size:.76rem;color:#8b99ab;margin-left:auto}
+.comment p{font-size:.9rem;color:var(--ink-soft)}
+.comment-actions{display:flex;gap:1rem;margin-top:.6rem;font-size:.8rem}
+.comment-actions button{color:var(--ink-soft);transition:color .2s}
+.comment-actions button:hover{color:var(--primary)}
+.comment-actions button.on{color:var(--accent-deep);font-weight:600}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--primary-deep);color:#b9cbe0;padding:3.2rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin-bottom:.9rem;font-weight:700}
+.site-footer p{font-size:.86rem;line-height:1.85;color:#a9bfd6}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#b9cbe0;font-size:.87rem;transition:color .2s}
+.site-footer a:hover{color:var(--accent)}
+.footer-logo{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.8rem}
+.footer-logo .mark{width:30px;height:30px;border-radius:8px;background:var(--accent);color:var(--primary-deep);display:grid;place-items:center;font-size:.68rem;font-weight:800}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8fa6c0;
+}
+.social{display:flex;gap:.5rem;margin-top:.9rem}
+.social button{
+  width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.09);
+  color:#dbe7f4;display:grid;place-items:center;font-size:.74rem;transition:background .2s,color .2s;
+}
+.social button:hover{background:var(--accent);color:var(--primary-deep)}
+
+/* ---------- toast & backtop ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--primary-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;border:1px solid rgba(232,176,75,.4);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:12px;
+  background:var(--primary);color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,background .2s;z-index:110;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--accent);color:var(--primary-deep)}
+
+/* ---------- modal ---------- */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(14,28,45,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:150;opacity:0;pointer-events:none;
+  transition:opacity .25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:16px;max-width:30rem;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:var(--shadow-lg);transform:translateY(14px);transition:transform .25s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{font-size:1.1rem;color:var(--primary-deep);margin-bottom:.5rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.modal .btn{padding:.55rem 1.15rem;font-size:.86rem}
+.modal .btn-solid{background:var(--primary);color:#fff}
+.modal .btn-solid:hover{background:var(--primary-deep)}
+.modal .btn-line{border:1px solid var(--line);color:var(--ink-soft)}
+.modal .btn-line:hover{border-color:var(--primary-soft);color:var(--primary)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.4rem 0 3.8rem}
+  .hero-figure{max-width:33rem}
+  .product-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+}
+@media (max-width:768px){
+  .header-search{display:none}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;padding:.7rem 1.2rem 1.2rem;gap:.2rem}
+  .nav a{padding:.7rem .4rem;border-bottom:1px dashed #eef2f7;border-radius:0}
+  .nav-toggle{display:grid;margin-left:auto}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.6rem}
+  .hero-stats div strong{font-size:1.2rem}
+  .hero-stats div span{font-size:.74rem}
+  .product-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .section{padding:2.8rem 0}
+  .quote-band{padding:2rem 1.4rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-badge{left:auto;right:.8rem;bottom:-.8rem}
+}
+@media (max-width:420px){
+  .wrap{width:calc(100% - 1.8rem)}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"虎影b944",
+      "alternateName":"虎影b944的dcom",
+      "slogan":"把真实光影片段留在手边",
+      "description":"虎影b944影像工坊专注便携影像设备与日常创作记录，提供轻量拍摄方案与内容服务。",
+      "logo":"https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=200&q=80",
+      "url":"https://www.huyingb944-dcom.example"
+    },
+    {
+      "@type":"WebSite",
+      "name":"虎影b944的dcom",
+      "url":"https://www.huyingb944-dcom.example",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.huyingb944-dcom.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"虎影b944适合新手使用吗？","acceptedAnswer":{"@type":"Answer","text":"虎影b944提供简易模式与引导式参数，新手按提示即可完成日常记录。"}},
+        {"@type":"Question","name":"虎影b944的dcom提供哪些内容？","acceptedAnswer":{"@type":"Answer","text":"提供机型介绍、拍摄方法解析、创作笔记与售后支持等栏目。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="虎影b944 首页">
+      <span class="mark" aria-hidden="true">虎</span>
+      <span>虎影b944<small>HUYING STUDIO</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#series">机型系列</a></li>
+        <li><a href="#craft">拍摄方法</a></li>
+        <li><a href="#stories">创作故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <form class="header-search" id="headerSearch" role="search" aria-label="站内搜索">
+      <label class="visually-hidden" for="searchInput">搜索虎影b944内容</label>
+      <input id="searchInput" type="search" placeholder="搜索机型或内容" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">虎影b944 官方品牌站</span>
+        <h1 id="heroTitle">虎影b944的dcom，把真实<em>光影片段</em>留在手边</h1>
+        <p class="lead">虎影b944影像工坊围绕便携影像设备与日常创作展开，从机身材质、按键手感，到成片色彩与记录节奏，我们希望每一次按下快门都有清晰的理由。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览机型系列</a>
+          <a class="btn btn-ghost" href="#craft">了解拍摄方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>b944</strong><span>系列型号标识</span></div>
+          <div><strong>7 类</strong><span>常用拍摄场景</span></div>
+          <div><strong>12 期</strong><span>年度创作笔记</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?w=900&q=80" alt="虎影b944影像工坊拍摄场景，手持便携影像设备记录城市光影" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">
+          <strong>虎影b944的dcom</strong>
+          便携影像 · 日常记录
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">品牌简介</span>
+        <h2 id="aboutTitle">虎影b944，一个为记录而生的影像品牌</h2>
+        <p>虎影b944的dcom并不是一个只谈参数的页面，它更像一本关于观看方式的操作手册。我们相信设备只是起点，真正被留存下来的是当时的光线、声音与心情。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">轻</div>
+          <h3>轻量机身与握持</h3>
+          <p>虎影b944在结构上减少冗余装饰，让拇指自然落在常用按键附近，长时间手持也不易疲劳，适合散步、旅行与日常通勤记录。</p>
+          <ul>
+            <li>圆角边框，贴合手掌曲线</li>
+            <li>按键分区清晰，盲操更稳</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">色</div>
+          <h3>克制的色彩表达</h3>
+          <p>虎影b944的色彩调校偏向自然，肤色不偏红、绿意不浮夸。我们更愿意保留现场本来的空气感，而不是把画面推向过饱和。</p>
+          <ul>
+            <li>三档色彩倾向可选</li>
+            <li>暗光下保留细腻过渡</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">记</div>
+          <h3>可持续的创作习惯</h3>
+          <p>虎影b944的dcom长期整理创作笔记，把构图、走位、光线判断拆成可以练习的小步骤，帮助使用者形成自己的观察节奏。</p>
+          <ul>
+            <li>每月更新拍摄清单</li>
+            <li>社区分享与作品点评</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERIES / FILTER -->
+  <section class="section alt" id="series" aria-labelledby="seriesTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">机型系列</span>
+        <h2 id="seriesTitle">虎影b944系列与常用配件</h2>
+        <p>不同场景对设备的要求并不相同。以下机型与配件按使用方式归类，点击标签可快速筛选，也可以直接查看单个机型的简介与适配场景。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="机型筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="pocket" aria-pressed="false">随身记录</button>
+        <button class="chip" data-filter="studio" aria-pressed="false">室内创作</button>
+        <button class="chip" data-filter="travel" aria-pressed="false">旅行外拍</button>
+        <button class="chip" data-filter="accessory" aria-pressed="false">配件支持</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="product reveal" data-cat="pocket">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80" alt="虎影b944 Pocket 随身记录机型外观展示" width="800" height="550" loading="lazy">
+            <span class="p-tag">随身记录</span>
+          </figure>
+          <div class="p-body">
+            <h3>虎影b944 Pocket</h3>
+            <p class="meta">轻量机身 · 单手操作</p>
+            <p>面向日常通勤与散步场景，开机速度快，按键反馈直接，适合随手记录街角的光与人物动作。</p>
+            <div class="p-actions">
+              <button class="mini-btn like-btn" data-count="128"><span aria-hidden="true">♡</span> <span class="num">128</span></button>
+              <button class="mini-btn save-btn"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product reveal" data-cat="studio">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80" alt="虎影b944 Studio 室内创作用影像设备细节" width="800" height="550" loading="lazy">
+            <span class="p-tag">室内创作</span>
+          </figure>
+          <div class="p-body">
+            <h3>虎影b944 Studio</h3>
+            <p class="meta">稳定画质 · 细节优先</p>
+            <p>适合桌面静物、人物访谈与小型棚拍，画面层次平稳，长时间录制时发热控制克制。</p>
+            <div class="p-actions">
+              <button class="mini-btn like-btn" data-count="96"><span aria-hidden="true">♡</span> <span class="num">96</span></button>
+              <button class="mini-btn save-btn"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product reveal" data-cat="travel">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80" alt="虎影b944 Travel 旅行外拍场景中的便携设备" width="800" height="550" loading="lazy">
+            <span class="p-tag">旅行外拍</span>
+          </figure>
+          <div class="p-body">
+            <h3>虎影b944 Travel</h3>
+            <p class="meta">宽域视野 · 轻装出发</p>
+            <p>为山野、海边与城市漫游准备，适合拍摄大场景与人物行走，顺手记录沿途的风与云。</p>
+            <div class="p-actions">
+              <button class="mini-btn like-btn" data-count="174"><span aria-hidden="true">♡</span> <span class="num">174</span></button>
+              <button class="mini-btn save-btn"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product reveal" data-cat="accessory">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519183071298-a2962feb14f4?w=800&q=80" alt="虎影b944 配件支持系列与手持支架组合" width="800" height="550" loading="lazy">
+            <span class="p-tag">配件支持</span>
+          </figure>
+          <div class="p-body">
+            <h3>虎影b944 手持支架</h3>
+            <p class="meta">稳固支撑 · 快速拆装</p>
+            <p>与虎影b944系列通用，适合延时记录与长时段拍摄，折叠后可直接放入外套口袋。</p>
+            <div class="p-actions">
+              <button class="mini-btn like-btn" data-count="62"><span aria-hidden="true">♡</span> <span class="num">62</span></button>
+              <button class="mini-btn save-btn"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product reveal" data-cat="pocket">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1495707902641-75cac588d2e9?w=800&q=80" alt="虎影b944 Mini 口袋机型与日常随身物品合影" width="800" height="550" loading="lazy">
+            <span class="p-tag">随身记录</span>
+          </figure>
+          <div class="p-body">
+            <h3>虎影b944 Mini</h3>
+            <p class="meta">口袋尺寸 · 即取即拍</p>
+            <p>体积更小，适合随身携带。它不会打断当下的交谈与散步，却能在需要时迅速进入记录状态。</p>
+            <div class="p-actions">
+              <button class="mini-btn like-btn" data-count="143"><span aria-hidden="true">♡</span> <span class="num">143</span></button>
+              <button class="mini-btn save-btn"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product reveal" data-cat="travel">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800&q=80" alt="虎影b944 Travel Pro 户外旅行记录设备" width="800" height="550" loading="lazy">
+            <span class="p-tag">旅行外拍</span>
+          </figure>
+          <div class="p-body">
+            <h3>虎影b944 Travel Pro</h3>
+            <p class="meta">户外适应 · 续航从容</p>
+            <p>面向长时间户外活动，机身密封处理更细致，适合清晨与傍晚光线变化较快的拍摄条件。</p>
+            <div class="p-actions">
+              <button class="mini-btn like-btn" data-count="88"><span aria-hidden="true">♡</span> <span class="num">88</span></button>
+              <button class="mini-btn save-btn"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">当前分类暂无匹配机型，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section class="section" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1552168324-d612d77725e3?w=900&q=80" alt="虎影b944拍摄方法演示，观察光线的创作者" width="900" height="720" loading="lazy">
+        </figure>
+        <div class="reveal">
+          <span class="eyebrow">拍摄方法</span>
+          <h2 id="craftTitle">从看见到留下：虎影b944的三步记录法</h2>
+          <p>好的记录并不依赖复杂设备。虎影b944的dcom把日常拍摄整理成三个容易坚持的动作：先观察光，再确定主体，最后控制节奏。这三步看似简单，却能让画面更稳定、更有记忆点。</p>
+          <ul class="timeline">
+            <li>
+              <strong>第一步 · 观察光的方向</strong>
+              <span>侧光呈现质感，逆光呈现轮廓，散射光更柔和。先判断光从哪里来，再决定站位。</span>
+            </li>
+            <li>
+              <strong>第二步 · 给主体留出呼吸</strong>
+              <span>画面不必填满，人物视线前方留出空间，观者的注意力会更集中，故事感也更强。</span>
+            </li>
+            <li>
+              <strong>第三步 · 保持记录节奏</strong>
+              <span>同一场景连续记录两三段，从不同距离与角度取景，后期挑选时更有余地。</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="section alt" id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">创作故事</span>
+        <h2 id="storiesTitle">虎影b944的dcom创作现场记录</h2>
+        <p>来自不同城市的创作者，用虎影b944记录街区、山野与工作台。我们整理了三个场景片段，也欢迎你在评论区留下自己的观察。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card reveal">
+          <h3>清晨的旧街区</h3>
+          <p>清晨六点半，骑楼的阴影还没退去，早餐铺的蒸汽刚好被侧光照亮。虎影b944在低饱和环境下保留了细腻的层次，画面不显生硬。</p>
+        </article>
+        <article class="card reveal">
+          <h3>傍晚的江边步道</h3>
+          <p>逆光下的人物常常只剩轮廓，虎影b944的宽容度让细节得以保留。把主体放在画面三分之一处，天空与水面的过渡会更自然。</p>
+        </article>
+        <article class="card reveal">
+          <h3>夜里的工作台</h3>
+          <p>台灯光线与屏幕光混在一起，色温并不统一。虎影b944的自动白平衡表现稳定，桌面物品的质感与阴影过渡都还在。</p>
+        </article>
+      </div>
+
+      <div class="quote-band reveal">
+        <blockquote>“虎影b944让我重新开始留意路边的光。设备不打扰人，记录才会自然发生。”</blockquote>
+        <cite>—— 城市记录者 · 林岸</cite>
+      </div>
+
+      <div class="comments" id="comments">
+        <div class="comment reveal">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">岸</span>
+            <b>林岸</b>
+            <time datetime="2026-11-18">2026-11-18</time>
+          </div>
+          <p>虎影b944在阴天的表现比预期更稳，肤色没有明显偏色。建议新手先从固定机位开始练习构图。</p>
+          <div class="comment-actions">
+            <button class="reply-btn" data-open="1">展开回复</button>
+            <button class="like-comment"><span aria-hidden="true">♡</span> 有帮助</button>
+          </div>
+        </div>
+        <div class="comment reveal">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">舟</span>
+            <b>周小舟</b>
+            <time datetime="2026-11-26">2026-11-26</time>
+          </div>
+          <p>旅行时带了虎影b944 Travel，重量确实轻。海边风大，手持支架帮了大忙，回来整理素材节奏也顺。</p>
+          <div class="comment-actions">
+            <button class="reply-btn" data-open="2">展开回复</button>
+            <button class="like-comment"><span aria-hidden="true">♡</span> 有帮助</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal" style="text-align:center;margin-inline:auto">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于虎影b944的常见问题</h2>
+        <p>整理自站内咨询与创作者反馈，涵盖使用、维护与内容合作。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">虎影b944适合完全没有经验的新手吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合。虎影b944提供简易模式与引导式参数，开机后按提示即可完成日常记录。站内的拍摄方法栏目也按步骤拆解了构图与光线的基础判断。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">虎影b944的dcom包含哪些内容？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面包含品牌简介、机型系列、拍摄方法、创作故事与常见问答五个主要部分，并提供站内搜索与机型筛选，方便按场景查找需要的信息。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">户外拍摄时需要注意哪些细节？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议关注光线方向与风的影响，随身携带擦镜布，长时间拍摄前确认电量。虎影b944 Travel 系列在密封与续航上做了针对性处理，但仍建议避免长时间暴晒。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">如何参与创作故事的投稿？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在“联系我们”区域点击投稿入口，简要说明拍摄主题、时间与设备型号。我们会根据内容完整度安排在创作故事栏目中展示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section alt" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <span class="eyebrow">联系我们</span>
+          <h2 id="contactTitle">与虎影b944影像工坊保持联系</h2>
+          <p>无论是设备咨询、内容合作，还是想分享你的拍摄片段，都可以通过以下方式与我们沟通。工作日通常在一个工作日内回复。</p>
+          <ul class="timeline">
+            <li><strong>创作投稿</strong><span>提交主题、时间与拍摄说明，我们会与你确认展示安排。</span></li>
+            <li><strong>机型咨询</strong><span>说明使用场景与记录频率，我们会给出更贴近实际的建议。</span></li>
+            <li><strong>内容合作</strong><span>欢迎影像创作者、线下空间与生活方式品牌共同策划专题。</span></li>
+          </ul>
+          <div class="hero-actions" style="margin-top:1.4rem">
+            <button class="btn btn-primary" id="openSubmit" type="button">投稿入口</button>
+            <button class="btn btn-ghost" id="copyLink" type="button" style="border-color:var(--line);color:var(--primary)">复制本页链接</button>
+          </div>
+        </div>
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=900&q=80" alt="虎影b944影像工坊内容合作与创作者交流场景" width="900" height="720" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="mark" aria-hidden="true">虎</span>虎影b944</div>
+        <p>虎影b944的dcom是虎影b944影像工坊的品牌页面，围绕便携影像设备与日常创作记录展开，提供机型介绍、拍摄方法与创作故事。</p>
+        <div class="social">
+          <button type="button" aria-label="分享到社交平台" id="shareBtn">分享</button>
+          <button type="button" aria-label="复制链接" id="footCopy">复制</button>
+        </div>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#series">机型系列</a></li>
+          <li><a href="#craft">拍摄方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#stories">创作故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌信息</h4>
+        <p>虎影b944影像工坊<br>内容更新：2026-12-03<br>站点标识：huyingb944-dcom</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 虎影b944影像工坊 · 虎影b944的dcom</span>
+      <span>本页内容用于品牌与产品介绍</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">请准备拍摄主题、时间与设备型号，并附一段简要说明。提交后我们会根据内容完整度安排展示。</p>
+    <div class="modal-actions">
+      <button class="btn btn-line" id="modalCancel" type="button">稍后再说</button>
+      <button class="btn btn-solid" id="modalOk" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 站内搜索：过滤机型卡片 */
+  var searchForm = document.getElementById('headerSearch');
+  var searchInput = document.getElementById('searchInput');
+  var grid = document.getElementById('productGrid');
+  var products = Array.prototype.slice.call(grid.querySelectorAll('.product'));
+  var emptyTip = document.getElementById('emptyTip');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(p){
+      var matchCat = activeFilter === 'all' || p.getAttribute('data-cat') === activeFilter;
+      var text = p.textContent.toLowerCase();
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(kw){ showToast('已按“' + kw + '”筛选机型'); }
+    else { showToast('请输入关键词后再搜索'); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      var icon = likeBtn.querySelector('span[aria-hidden]');
+      if(liked){
+        num.textContent = base + 1;
+        icon.textContent = '♥';
+        likeBtn.setAttribute('aria-pressed','true');
+        showToast('已点赞，感谢支持');
+      } else {
+        num.textContent = base;
+        icon.textContent = '♡';
+        likeBtn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.innerHTML = saved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">☆</span> 收藏';
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var ans = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 评论展开与有帮助 */
+  document.querySelectorAll('.reply-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var opened = btn.getAttribute('data-open-state') === '1';
+      if(opened){
+        btn.textContent = '展开回复';
+        btn.setAttribute('data-open-state','0');
+        showToast('已收起回复');
+      } else {
+        btn.textContent = '收起回复';
+        btn.setAttribute('data-open-state','1');
+        showToast('已展开回复内容');
+      }
+    });
+  });
+  document.querySelectorAll('.like-comment').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.innerHTML = on ? '<span aria-hidden="true">♥</span> 有帮助' : '<span aria-hidden="true">♡</span> 有帮助';
+      showToast(on ? '感谢你的反馈' : '已取消标记');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制未成功，请手动选择地址栏');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click', copyLink);
+  document.getElementById('footCopy').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可通过浏览器分享菜单分享本页');
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  function openModal(){
+    modalMask.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    backtop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+                                       </html>
